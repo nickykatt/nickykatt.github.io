@@ -2,8 +2,10 @@
 layout: post
 title: "Weeknote 11: Deadlines, roadmapping and the end of interfaces"
 categories: [weeknotes, strategy]
-redirect_from: /weeknotes
-date: 2026-11-27
+redirect_from:
+  - /weeknotes
+  - /weeknotes/strategy/2026/11/27/Weeknote-11-Deadlines-roadmapping-and-the-end-of-interfaces.html
+date: 2026-11-20
 ---
 
 A challenging week, pulling together all our hard work for a big deadline on Friday, plus roadmapping, slides, insights from a new General Practice IT system and Roy Lilley's podcast.
@@ -57,25 +59,7 @@ On Monday he spoke a lot about waiting lists and waiting times, which is exactly
 | Interim 18-week targets | **65%** (hit, at 65.3%), then **70%** | Mar 2026, then Mar 2027 | <a href="https://www.instituteforgovernment.org.uk/publication/performance-tracker-2026/nhs" target="_blank" rel="noopener noreferrer">IfG</a> |
 | 92% standard | Projected **79%** (best case 88%) | Mar 2029 | <a href="https://www.instituteforgovernment.org.uk/publication/performance-tracker-2026/nhs" target="_blank" rel="noopener noreferrer">IfG</a> |
 
-Edward Deming warned against optimising the parts over the whole.
-
-### Design in the age of AI
-
-On this site I built a <a href="https://nickykatt.github.io/trains/" target="_blank" rel="noopener noreferrer">simple trains page</a> that I can quickly review in the morning before I head to the office, and in the office before I head home. Personally, although I use the app almost every day in the same way, Citymapper still doesn't seem to know what I need, and I'm starting to expect it more than ever. I managed to get the rail data key into Cloudflare to enable the page.
-
-There are some interesting points here. My wife doesn't understand why I would need this new interface; she travels in a very different way and her mental model of travel is different. She says she would just remember when the train times are, or just go to the station and wait for the train (she has a North London mindset, growing up close to tube stations: spoilt!). Something I don't get from Citymapper is better route planning during my journey. I want to know more about my connecting trains, and whether I jump off at Canada Water to get the Windrush line or stay on and just change at London Bridge, and I want to know that one minute before Canada Water. I also want to book an e-bike before I get out of the station.
-
-That's the way I travel across London. It's maybe a bit manic, but I like to get to places efficiently and on time.
-
-### Virtual body language
-
-We spend so much time on video calls staring into screens. I miss being in meeting rooms with people face-to-face; there is so much more to read and communicate through body language. I get a lot of energy from face-to-face interaction and endeavour to get into the office as much as I can. It was great to see and meet a lot of the Accenture teams on Monday.
-
-However, I've noticed that people give body language cues online, some deliberate and some involuntary.
-
-The standard mode is a poker face looking into the camera, but after a tough week you notice people with heads in hands, staring off to the side, rubbing faces. Our team is certainly working close to maximum capacity and it's starting to show in their expressions.
-
-It's time to take a step back, reflect on what we have delivered, reset and do some planning to close out Q3 and get set up for Q4.
+W. Edwards Deming warned against optimising the parts over the whole.
 
 ## Links
 
@@ -88,3 +72,14 @@ It's time to take a step back, reflect on what we have delivered, reset and do s
 - <a href="https://www.theguardian.com/society/2026/nov/18/cancer-patients-nhs-trust-unnecessary-chemotherapy-coventry" target="_blank" rel="noopener noreferrer">Cancer patients at NHS trust harmed by years of unnecessary chemotherapy, report finds</a> - The Guardian
 - <a href="https://frankieroberto.github.io/nhsnotes/posts/week-118-outlook-unsettled/" target="_blank" rel="noopener noreferrer">Week 118: Outlook unsettled</a> - Frankie Roberto, including his TestFlight app
 - <a href="https://assets.publishing.service.gov.uk/media/5f881de5d3bf7f632f6be1dd/NLC-thinkpiece-Systems-Leadership-GRINT.pdf" target="_blank" rel="noopener noreferrer">Systems leadership think piece</a> - Keith Grint, National Leadership Centre
+- <a href="https://deming.org/dr-deming-video-managing-the-organization-as-a-system/" target="_blank" rel="noopener noreferrer">Dr. Deming Video: Managing the Organization as a System</a> - The Deming Institute: a short clip on optimising the whole system rather than its parts
+
+***
+
+### Design in the age of AI
+
+On this site I built a <a href="https://nickykatt.github.io/trains/" target="_blank" rel="noopener noreferrer">simple trains page</a> that I can quickly review in the morning before I head to the office, and in the office before I head home. Personally, although I use the app almost every day in the same way, Citymapper still doesn't seem to know what I need, and I'm starting to expect it more than ever. I managed to get the rail data key into Cloudflare to enable the page.
+
+There are some interesting points here. My wife doesn't understand why I would need this new interface; she travels in a very different way and her mental model of travel is different. She says she would just remember when the train times are, or just go to the station and wait for the train (she has a North London mindset, growing up close to tube stations: spoilt!). Something I don't get from Citymapper is better route planning during my journey. I want to know more about my connecting trains, and whether I jump off at Canada Water to get the Windrush line or stay on and just change at London Bridge, and I want to know that one minute before Canada Water. I also want to book an e-bike before I get out of the station.
+
+That's the way I travel across London. It's maybe a bit manic, but I like to get to places efficiently and on time.
