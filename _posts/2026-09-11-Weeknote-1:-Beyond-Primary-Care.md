@@ -41,7 +41,7 @@ An interesting trait of being a permanent NHSE staff member working at Product L
 
 Generally, there are always loads of challenges around perm and contract staffing. The organisation is continuously evolving, at the end of the last restructure, the middle of the latest one (from what I have experienced), and trying to make sense of the next one. Most often the programme has a big reliance on supplier contracts to deliver, which enables you to be responsive and scale up and down at speed if necessary.
 
-This means working with teams from Accenture, CGI, PA Consulting, IBM, Hippo and Kainos, to name but a few. They each have their unique strengths and characteristics that you start to pick up on working here. Some act more as internal blended teams and some maintain more of a client/supplier structure. Some are more process driven and some are more sales driven. This should also be reflected in how you structure your contracts.
+This means working with a range of systems integrators and consultancies. They each have their unique strengths and characteristics that you start to pick up on working here. Some act more as internal blended teams and some maintain more of a client/supplier structure. Some are more process driven and some are more sales driven. This should also be reflected in how you structure your contracts.
 
 The big challenge is ensuring that contract and permanent staff are aligned around core outcomes and strategy, and focused on delivering solutions that address user needs. NHSE staff are by nature very invested in this. Supplier staff, however, also have to balance the goals of their business and have a secondary motivation, which is achieving the goals of their own organisation, usually more focused on revenue.
 

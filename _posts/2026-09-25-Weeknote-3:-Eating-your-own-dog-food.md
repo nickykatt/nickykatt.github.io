@@ -6,7 +6,7 @@ date: 2026-09-25
 
 My boss returned to work this week and, somewhat unexpectedly, it triggered a worry that I hadn't delivered to expectations. A useful reminder that the listen-and-understand phase doesn't always feel productive, even when it is.
 
-I'm also finding collaboration with peers on a shared workstream harder than expected. Building trust across Lead PMs takes time, and I'm working on it.
+I'm also learning how to build trust in a new peer group, which takes time.
 
 ## App-led or API-led and eating your own dog food
 
@@ -27,7 +27,7 @@ With my GPIT hat on, I was immediately curious which EPR would power this new vi
 
 ## Transformation strategy
 
-I'm not usually a fan of teams disappearing into a black hole and emerging with a strategy for everyone to organise around, but I also really respect that you need to protect teams from noise and to do any real innovation you have to break away from the existing landscape. There is a good leader on this and she seems to be able to cut-through the noise and is orchestrating a good transition - I wonder how I can contribute more? 
+I'm not usually a fan of teams disappearing into a black hole and emerging with a strategy for everyone to organise around, but I also really respect that you need to protect teams from noise and to do any real innovation you have to break away from the existing landscape. It seems to be well led, cutting through the noise and orchestrating a good transition - I wonder how I can contribute more? 
 
 ## More chats
 
