@@ -19,6 +19,7 @@ minima:
   skin: classic
   nav_pages:
     - about.md
+    - trains.md
   social_links:
     - { icon: "github", title: "Nickykatt at GitHub", url: "https://github.com/nickykatt/" }
     - { icon: "linkedin", title: "Nick at LinkedIn", url: "https://www.linkedin.com/in/nick-katz/" }

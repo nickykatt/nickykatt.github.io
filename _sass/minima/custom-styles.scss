@@ -1,18 +1,18 @@
+// The sub-footer (theme switcher) starts collapsed on every page load.
+// Clicking the toggle adds .sub-footer-open to .site-footer to expand it.
 .site-footer {
-  padding-bottom: $spacing-unit * 4;
+  padding-bottom: $spacing-unit * 2;
   transition: padding-bottom 0.5s;
   + .sub-footer {
-    height: 80px;
+    height: 15px;
     transition: height 0.5s;
-    .sf-toggle-icon { --icon-code: "\2191" }
+    .sf-toggle-icon { --icon-code: "\2193" }
   }
-  &.sub-footer-hidden {
-    padding-bottom: $spacing-unit * 2;
-    transition: padding-bottom 0.5s;
+  &.sub-footer-open {
+    padding-bottom: $spacing-unit * 4;
     + .sub-footer {
-      height: 15px;
-      transition: height 0.5s;
-      .sf-toggle-icon { --icon-code: "\2193" }
+      height: 80px;
+      .sf-toggle-icon { --icon-code: "\2191" }
     }
   }
 }
