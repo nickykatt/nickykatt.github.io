@@ -1,0 +1,488 @@
+# Product and strategy library
+#
+# Each entry appears on /library/. To add one, copy an entry, paste it in the
+# right section (books or ideas) and edit it. Only id, title, author, year,
+# category and summary are required; any tab with no content is hidden.
+#
+#   id          - short unique slug, used in links (/library/#good-strategy)
+#   category    - strategy, discovery, execution, platforms or organisation
+#   lede        - one or two sentences shown in italics at the top
+#   summary     - a short paragraph, in your own words
+#   key_ideas   - list of { name, text }
+#   tools       - list of { name, text }: techniques you can actually use
+#   quotes      - list of { text, source }: check exact wording against the book
+#   takeaways   - list of short lines, ideally NHS or public-sector examples
+#   added       - date you added it (YYYY-MM-DD)
+
+books:
+  - id: good-strategy
+    title: "Good Strategy / Bad Strategy"
+    author: "Richard Rumelt"
+    year: 2011
+    category: strategy
+    added: 2026-12-11
+    lede: "Most things called strategy are really goals in aspirational language. Rumelt shows what real strategy is, and why it is so rare."
+    summary: "Rumelt argues that good strategy has a simple structure he calls the kernel: a diagnosis of the challenge, a guiding policy that channels effort, and coherent actions that carry it out. Bad strategy, common in business and government, mistakes ambition for strategy, uses buzzwords to avoid hard choices, and treats goals as if they were plans."
+    key_ideas:
+      - name: "The kernel"
+        text: "Diagnosis (what is going on), guiding policy (the overall approach) and coherent actions (co-ordinated steps that reinforce each other)."
+      - name: "The four hallmarks of bad strategy"
+        text: "Fluff, failure to face the challenge, mistaking goals for strategy, and bad strategic objectives that are either a wish list or impossible."
+      - name: "Proximate objectives"
+        text: "Set near-term objectives that are close enough to achieve. They turn an overwhelming challenge into something the organisation can act on."
+      - name: "Sources of power"
+        text: "Leverage, focus, design, chain-link systems (where the weakest link sets performance) and using inertia and dynamics to your advantage."
+    tools:
+      - name: "Write the kernel on one page"
+        text: "Force the strategy into three short sections: diagnosis, guiding policy, coherent actions. If you can't, you don't yet have a strategy."
+      - name: "Bad strategy check"
+        text: "Read every line of a strategy and ask: is this a choice, or just something we'd like to happen?"
+      - name: "Find the weakest link"
+        text: "In a chain-link system, improving strong parts does nothing. Look for the constraint that limits the whole."
+    takeaways:
+      - "A national programme strategy that is a list of goals ('modern, interoperable, by 2030') isn't a strategy until it names the challenge and the choice."
+      - "Lead with the diagnosis. Being honest about what went wrong last time is what makes the guiding policy believable."
+      - "Use proximate objectives, such as one thin slice working end to end, to make a big transformation workable."
+
+  - id: the-crux
+    title: "The Crux"
+    author: "Richard Rumelt"
+    year: 2022
+    category: strategy
+    added: 2026-12-11
+    lede: "The follow-up to Good Strategy / Bad Strategy: start with the challenge, not the goal, and find the part of it you can actually crack."
+    summary: "Rumelt argues that strategy should be built around the most important challenges an organisation faces, not around goals set in advance. The crux is the part of a challenge that is both critical and addressable. Finding it takes honest diagnosis and judgement, and it lets an organisation put its effort where it will make the biggest difference."
+    key_ideas:
+      - name: "The crux"
+        text: "The most important part of a challenge that you have a real chance of solving."
+      - name: "Challenge first, goals second"
+        text: "Setting goals before understanding the challenge produces wish lists. Strategy should flow from the challenge."
+      - name: "Strategy as a group process"
+        text: "Rumelt describes a facilitated way of working through challenges with a leadership group, holding off on solutions until the challenges are clear."
+    tools:
+      - name: "List the challenges, then rank them"
+        text: "Name every significant challenge, then judge each on importance and how addressable it is. The crux sits where both are high."
+      - name: "Delay the solution"
+        text: "In workshops, keep the group on the problem longer than feels comfortable before discussing answers."
+    takeaways:
+      - "In a large NHS programme, the crux is often not the technology but something like adoption, legacy constraints or funding rules."
+      - "Use the crux to explain why the plan focuses where it does, and what it deliberately leaves until later."
+
+  - id: continuous-discovery-habits
+    title: "Continuous Discovery Habits"
+    author: "Teresa Torres"
+    year: 2021
+    category: discovery
+    added: 2026-12-11
+    lede: "Discovery isn't a phase. It's a weekly habit of talking to users and testing assumptions, done by the team that builds the product."
+    summary: "Torres sets out a structured, sustainable way to do product discovery. A product trio (product, design and engineering) talks to customers every week, maps what they learn into an opportunity solution tree, and tests the assumptions behind several possible solutions before committing to one. The aim is to connect day-to-day decisions to a clear outcome."
+    key_ideas:
+      - name: "Weekly touchpoints"
+        text: "The team that builds the product talks to customers at least weekly, in small research activities rather than big research projects."
+      - name: "The opportunity solution tree"
+        text: "A visual map from a desired outcome to the opportunities (needs, pain points, desires) that could drive it, then to solutions and the experiments that test them."
+      - name: "Compare and contrast"
+        text: "Consider several solutions for the same opportunity, so you are choosing between options rather than defending one idea."
+      - name: "Assumption testing"
+        text: "Break each solution into its underlying assumptions (desirability, viability, feasibility, usability, ethics) and test the riskiest ones first."
+    tools:
+      - name: "Opportunity solution tree"
+        text: "Start with one outcome at the top. Branch to opportunities from research, then to solutions, then to assumption tests."
+      - name: "Interview snapshots"
+        text: "A one-page summary after each interview: a memorable quote, key insights, opportunities and a quick picture of the person's experience."
+      - name: "Story-based interviewing"
+        text: "Ask people to tell you about a specific time they did something, rather than asking what they generally do or would do."
+      - name: "Assumption mapping"
+        text: "Plot assumptions by how important and how uncertain they are; test the important, uncertain ones."
+    takeaways:
+      - "Set up a regular, lightweight rhythm of talking to clinicians, admin staff and patients, rather than one large discovery every few years."
+      - "Opportunity solution trees work well for showing policy colleagues how a backlog links back to an outcome."
+
+  - id: inspired
+    title: "Inspired"
+    author: "Marty Cagan"
+    year: 2008
+    category: execution
+    added: 2026-12-11
+    lede: "How the best technology product teams work, and why empowered teams solving problems beat feature teams working through a roadmap."
+    summary: "Cagan describes how strong product organisations discover and deliver products that customers love and that work for the business. He separates product discovery (working out what to build) from delivery (building it well), and argues for empowered, cross-functional teams that are given problems to solve rather than features to build. The second edition (2017) updates the book substantially."
+    key_ideas:
+      - name: "The four risks"
+        text: "Value (will people use or buy it?), usability (can they work out how?), feasibility (can we build it?) and business viability (does it work for the organisation?)."
+      - name: "Discovery and delivery"
+        text: "Run discovery continuously alongside delivery, using quick, cheap tests to find what's worth building."
+      - name: "Empowered product teams"
+        text: "Give teams problems and outcomes, not feature lists. Missionaries outperform mercenaries."
+      - name: "The product manager's role"
+        text: "Deep knowledge of users, data, the business and the industry, used to make sure what the team builds is valuable and viable."
+    tools:
+      - name: "Prototypes"
+        text: "Use the right fidelity of prototype to test the specific risk you're worried about, before building production software."
+      - name: "Product vision and strategy"
+        text: "A compelling vision several years out, and a strategy that sequences the problems to solve to get there."
+      - name: "Four-risk review"
+        text: "For each idea, ask which of the four risks is biggest and test that first."
+    takeaways:
+      - "In the NHS, business viability includes clinical safety, information governance and policy fit. Test these early, not at the end."
+      - "A roadmap of outcomes and problems gives teams room to find the best solution."
+
+  - id: lean-startup
+    title: "The Lean Startup"
+    author: "Eric Ries"
+    year: 2011
+    category: execution
+    added: 2026-12-11
+    lede: "Under extreme uncertainty, the unit of progress is validated learning, not output."
+    summary: "Ries applies lean thinking to building new products and services. Instead of long plans, teams go round a build-measure-learn loop as fast as possible, using minimum viable products to test the riskiest assumptions. Progress is measured by what you learn, and teams decide regularly whether to persevere or change direction."
+    key_ideas:
+      - name: "Build-measure-learn"
+        text: "Turn ideas into something testable, measure how people respond, and learn whether to continue. The aim is to get round the loop quickly."
+      - name: "Minimum viable product"
+        text: "The smallest thing you can build to test a hypothesis and learn, not a cut-down version of the final product."
+      - name: "Validated learning"
+        text: "Learning backed by evidence from real users, not opinion."
+      - name: "Pivot or persevere"
+        text: "Decide at set points whether the evidence supports the current approach, or calls for a structured change of direction."
+    tools:
+      - name: "Leap-of-faith assumptions"
+        text: "Find the value and growth assumptions that everything else depends on, and test them first."
+      - name: "Innovation accounting"
+        text: "Set a baseline, tune the product towards an ideal, then decide whether to pivot or persevere."
+      - name: "Actionable metrics"
+        text: "Prefer metrics that show cause and effect, such as cohorts and split tests, over vanity metrics like total sign-ups."
+    takeaways:
+      - "Public services can't 'fail fast' in live operation, but they can learn fast in contained pilots with a safe fallback."
+      - "Pivot-or-persevere decisions map naturally onto product gates and staged funding."
+
+  - id: mom-test
+    title: "The Mom Test"
+    author: "Rob Fitzpatrick"
+    year: 2013
+    category: discovery
+    added: 2026-12-11
+    lede: "Everyone will tell you your idea is good. This short book teaches you how to ask questions that even your mum can't lie to you about."
+    summary: "Fitzpatrick shows how to have customer conversations that produce useful evidence instead of polite encouragement. The trick is to talk about people's lives and past behaviour, not your idea, and to treat compliments and hypothetical promises as noise. Good conversations end with a real commitment or a clear no."
+    key_ideas:
+      - name: "Talk about their life, not your idea"
+        text: "Once you pitch, people get polite. Ask about their problems, workarounds and what they actually do."
+      - name: "Specifics in the past"
+        text: "Ask about specific things that happened, not generalisations or what they might do in future."
+      - name: "Bad data"
+        text: "Compliments, fluff (generic claims and hypotheticals) and feature requests are not evidence. Dig underneath them."
+      - name: "Commitment and advancement"
+        text: "A meeting went well if it ends with the person giving up something: time, reputation or money."
+    tools:
+      - name: "Mom-test questions"
+        text: "'When did that last happen?', 'What did you do about it?', 'What else have you tried?', 'Why bother?'"
+      - name: "Know your three big questions"
+        text: "Before each conversation, decide the three most important things you need to learn."
+      - name: "Deflect compliments"
+        text: "When someone says they love the idea, steer back to their real situation and behaviour."
+    takeaways:
+      - "With busy clinicians, ask how they handled the last tricky referral, not whether a new feature would help."
+      - "Treat 'that would be great' from a stakeholder as fluff until they commit time or a pilot site."
+
+  - id: escaping-the-build-trap
+    title: "Escaping the Build Trap"
+    author: "Melissa Perri"
+    year: 2018
+    category: strategy
+    added: 2026-12-11
+    lede: "Organisations get stuck measuring success by what they ship. Good product management brings the focus back to outcomes."
+    summary: "Perri describes the build trap: organisations measure success by features shipped instead of value created. She sets out how product management, strategy and organisational structure can refocus teams on outcomes for users and the business, and how leaders can create the conditions for that."
+    key_ideas:
+      - name: "The build trap"
+        text: "Measuring output (features delivered, dates hit) instead of outcomes (changes in user behaviour and value)."
+      - name: "Product management as a role"
+        text: "The product manager connects business goals and user problems, and doesn't simply take orders or act as a mini-CEO."
+      - name: "Layers of strategy"
+        text: "A company vision, a small number of strategic intents, product initiatives and then options, so each level of work links to the one above."
+      - name: "Outcome-oriented organisations"
+        text: "Leaders set direction and outcomes; teams decide how to achieve them. Policies, rewards and funding need to support that."
+    tools:
+      - name: "The product kata"
+        text: "Understand the direction, analyse the problem, set the next goal, choose what to try, and repeat."
+      - name: "Outcome roadmaps"
+        text: "Roadmaps built around problems and outcomes, with themes rather than dates for features."
+    takeaways:
+      - "Commit to outcomes and decision dates, not feature delivery dates, when presenting to policy colleagues."
+      - "Ask what a programme rewards. If it rewards milestones met, it will produce outputs."
+
+  - id: thinking-in-systems
+    title: "Thinking in Systems"
+    author: "Donella Meadows"
+    year: 2008
+    category: strategy
+    added: 2026-12-11
+    lede: "A clear primer on how systems behave, and why well-meant interventions so often make things worse."
+    summary: "Meadows introduces the basics of systems thinking: stocks, flows, feedback loops and delays. She explains why complex systems resist change, describes the recurring traps systems fall into, and sets out the places where a small change can have a large effect. Published after her death, it remains one of the most accessible introductions to the subject."
+    key_ideas:
+      - name: "Stocks and flows"
+        text: "A stock (like a waiting list) only changes through its inflows and outflows. Understand those before trying to change the stock."
+      - name: "Feedback loops"
+        text: "Balancing loops keep things stable; reinforcing loops amplify change. Delays in loops cause overshoot and oscillation."
+      - name: "System traps"
+        text: "Recurring patterns such as policy resistance, the tragedy of the commons, drift to low performance, shifting the burden and seeking the wrong goal."
+      - name: "Leverage points"
+        text: "Places to intervene, from weak (numbers and parameters) to strong (goals, rules, information flows and the mindset behind the system)."
+    tools:
+      - name: "Stock and flow sketches"
+        text: "Draw the main stocks and flows of a service to see where queues build and what drives them."
+      - name: "Causal loop diagrams"
+        text: "Map how factors affect each other to find the feedback loops behind a persistent problem."
+      - name: "Leverage-point check"
+        text: "For any proposed fix, ask how high it sits on the leverage list. Changing targets is weaker than changing information flows."
+    takeaways:
+      - "Elective waiting lists are stocks: adding capacity helps only if demand, referrals and flow are understood too."
+      - "Targets can create 'seeking the wrong goal' traps. Watch for the behaviour a measure encourages."
+
+  - id: shape-up
+    title: "Shape Up"
+    author: "Ryan Singer (Basecamp)"
+    year: 2019
+    category: execution
+    added: 2026-12-11
+    lede: "Basecamp's alternative to endless backlogs and sprints: shape the work, bet on it, and give a team six weeks to build it."
+    summary: "Singer describes how Basecamp plans and builds product. Senior people shape work in advance, setting the problem, the appetite (how much time it's worth) and the rough solution. A betting table chooses what to build in the next six-week cycle, and a small team has full responsibility to deliver it. There is no running backlog, and unfinished work does not automatically roll over."
+    key_ideas:
+      - name: "Appetite, not estimates"
+        text: "Decide how much time a problem is worth first, then shape a solution that fits, instead of estimating a fixed solution."
+      - name: "Shaping"
+        text: "Define work at the right level: rough enough to leave room for the team, solved enough to avoid rabbit holes, and bounded."
+      - name: "Betting, not backlogs"
+        text: "Each cycle, decide which shaped pitches to bet on. Ideas that aren't chosen don't pile up in a backlog."
+      - name: "Fixed time, variable scope"
+        text: "Six-week cycles with a cool-down period afterwards. The circuit breaker means work that doesn't finish doesn't automatically get more time."
+    tools:
+      - name: "Breadboarding and fat-marker sketches"
+        text: "Low-fidelity ways to describe a solution's flow or layout without over-specifying the design."
+      - name: "The pitch"
+        text: "A short write-up with problem, appetite, solution, rabbit holes and no-gos, used at the betting table."
+      - name: "Hill charts"
+        text: "Show each part of the work as uphill (still working out how) or downhill (just execution), instead of percentage complete."
+    takeaways:
+      - "Setting an appetite is a useful way to talk with policy colleagues about how much a problem is worth, before debating solutions."
+      - "Hill charts are a more honest progress report than percentage complete on uncertain work."
+
+  - id: platformland
+    title: "Platformland"
+    author: "Richard Pope"
+    year: 2024
+    category: platforms
+    added: 2026-12-11
+    lede: "A picture of public services built from shared, open building blocks, and what it would take to get there."
+    summary: "Pope, who worked on GOV.UK and government as a platform, sets out a vision for public services built from shared components, data and APIs instead of separate, one-off systems. He looks at what this would mean for how services are designed, governed and held to account, and argues that platforms must stay legible and trustworthy to the people who use them."
+    key_ideas:
+      - name: "Services built from shared parts"
+        text: "Common components, data held once and open APIs let services be put together and changed more easily."
+      - name: "Legibility and accountability"
+        text: "People should be able to understand how platforms make decisions about them, and challenge them."
+      - name: "Platforms as long-term infrastructure"
+        text: "A platform needs to be run, funded and governed for the long term, not delivered as a one-off project."
+    tools:
+      - name: "Separate the shared from the specific"
+        text: "For any service, ask which parts are common infrastructure that others could reuse, and which are unique to this service."
+      - name: "Data held once"
+        text: "Look for where the same data is collected or stored in several places, and whether one trusted source could serve them all."
+    takeaways:
+      - "Framing a core NHS record, such as a referral, as national infrastructure that many services use is stronger than framing it as one system to replace."
+      - "Plan platform funding and governance as ongoing, not as a project that ends at go-live."
+
+  - id: team-topologies
+    title: "Team Topologies"
+    author: "Matthew Skelton and Manuel Pais"
+    year: 2019
+    category: organisation
+    added: 2026-12-11
+    lede: "Organise teams for fast flow of change, and design the team structure you want your systems to reflect."
+    summary: "Skelton and Pais offer a practical model for organising technology teams. They define four team types and three ways teams interact, and put cognitive load and Conway's law at the centre of organisation design. The aim is fast, sustainable flow of change, with team boundaries that match the architecture you want."
+    key_ideas:
+      - name: "Four team types"
+        text: "Stream-aligned (owns a flow of work to users), platform (provides self-service capabilities), enabling (helps others build skills) and complicated-subsystem (specialist areas)."
+      - name: "Three interaction modes"
+        text: "Collaboration, X-as-a-service and facilitating. Choose the mode deliberately and change it as needs change."
+      - name: "Cognitive load"
+        text: "Limit what each team has to hold in its head. A team with too much to own slows down and makes more mistakes."
+      - name: "The inverse Conway manoeuvre"
+        text: "Shape teams to match the system architecture you want, since the system will end up mirroring the organisation."
+    tools:
+      - name: "Team API"
+        text: "A short description of what a team owns, how to work with it and what it offers others."
+      - name: "Cognitive load assessment"
+        text: "Ask teams how many domains and systems they own, and whether they can understand them well."
+    takeaways:
+      - "A services and capabilities operating model is the stream-aligned and platform split in another form."
+      - "If each programme workstream builds its own components, the result will be several systems, not one platform."
+
+  - id: how-big-things-get-done
+    title: "How Big Things Get Done"
+    author: "Bent Flyvbjerg and Dan Gardner"
+    year: 2023
+    category: execution
+    added: 2026-12-11
+    lede: "Why most big projects overrun, and what the rare successes do differently."
+    summary: "Drawing on a large database of major projects, Flyvbjerg shows that most go over budget, take longer than planned and deliver less benefit than promised, and that IT projects are among the riskiest. The successful ones plan slowly and carefully, test thoroughly, then deliver fast. They use modular designs, experienced teams and forecasts based on how similar projects actually turned out."
+    key_ideas:
+      - name: "Think slow, act fast"
+        text: "Spend time planning and testing when change is cheap, so delivery, when change is expensive, can be quick."
+      - name: "The iron law of megaprojects"
+        text: "Over budget, over time, under benefits, over and over again. Assume your project is not an exception."
+      - name: "Lego"
+        text: "Build from small, repeatable modules that can be tested and improved, rather than one bespoke whole."
+      - name: "Fat tails"
+        text: "Some project types, including IT, don't just overrun a little. A few overrun catastrophically, so plan for the tail risk."
+    tools:
+      - name: "Reference-class forecasting"
+        text: "Estimate cost and time from the actual results of a group of similar past projects, then adjust."
+      - name: "Iterative planning"
+        text: "Treat the plan as something to test and simulate (Flyvbjerg cites Pixar's approach) before committing."
+      - name: "Start from the right-hand side"
+        text: "Begin with the goal and work back to the plan, so the purpose stays clear."
+    takeaways:
+      - "Use past NHS IT programmes as the reference class when someone proposes a confident national delivery date."
+      - "This book is strong evidence that test-and-learn is the risk-averse option, not the experimental one."
+
+  - id: kill-it-with-fire
+    title: "Kill It with Fire"
+    author: "Marianne Bellotti"
+    year: 2021
+    category: platforms
+    added: 2026-12-11
+    lede: "A practical guide to modernising legacy systems, and why big-bang rewrites usually fail."
+    summary: "Bellotti, who worked on government legacy modernisation, argues that old systems are rarely as bad as they look and that full rewrites often fail. She focuses on modernising incrementally, keeping momentum, defining what success looks like, and handling the organisational side of change as carefully as the technical side."
+    key_ideas:
+      - name: "Respect the legacy system"
+        text: "It has survived because it does something useful. Understand what before deciding how to replace it."
+      - name: "Incremental modernisation"
+        text: "Move capabilities across gradually rather than attempting one large rewrite."
+      - name: "Momentum matters"
+        text: "Modernisation projects often fail when they stop showing progress. Plan visible wins early."
+      - name: "Organisational design"
+        text: "Legacy problems are often organisational problems. Team structure and incentives shape what gets built."
+    tools:
+      - name: "Strangler approach"
+        text: "Put new functionality behind a stable interface and route traffic to it piece by piece."
+      - name: "Define 'done'"
+        text: "Agree measurable goals for the modernisation, so the work doesn't drift into endless improvement."
+    takeaways:
+      - "When a new system has to run alongside the old one too early, it tends to inherit the constraints it was meant to remove."
+      - "Prove a new core in a contained setting before it has to coexist with the whole legacy estate."
+
+  - id: wardley-maps
+    title: "Wardley Maps"
+    author: "Simon Wardley"
+    year: 2016
+    category: strategy
+    added: 2026-12-11
+    lede: "A way to see the landscape before choosing a strategy: map what you depend on and how mature each part is."
+    summary: "Wardley, whose book is published free online, argues that most strategy happens without a map of the situation. A Wardley map shows a value chain, from user needs down to the components that meet them, against how evolved each component is, from new and uncertain to commodity. It helps teams decide what to build, buy or reuse, and spot patterns in how markets change."
+    key_ideas:
+      - name: "Value chain"
+        text: "Start from a user need, then map the components that meet it, with visible components at the top and infrastructure at the bottom."
+      - name: "Evolution"
+        text: "Components move from genesis to custom-built, then product, then commodity. Each stage needs different methods and teams."
+      - name: "Doctrine"
+        text: "Universal good practices, such as knowing your users and using appropriate methods, that apply whatever the situation."
+      - name: "Inertia"
+        text: "Past success with one way of working creates resistance to change as components evolve."
+    tools:
+      - name: "Draw a Wardley map"
+        text: "List user needs, add the components beneath them, then place each on the evolution axis."
+      - name: "Build, buy or reuse"
+        text: "Build what is novel and differentiating; buy or reuse what is already a product or commodity."
+    takeaways:
+      - "Identity, notifications and booking are probably commodity or shared NHS services; the core record may be the only part that truly needs building."
+      - "Maps help with spend controls and supplier conversations by showing where custom work is justified."
+
+  - id: playing-to-win
+    title: "Playing to Win"
+    author: "A.G. Lafley and Roger L. Martin"
+    year: 2013
+    category: strategy
+    added: 2026-12-11
+    lede: "Strategy is a set of linked choices. You haven't made a strategy until you've chosen where to play and how to win."
+    summary: "Drawing on Lafley's time leading Procter & Gamble, the authors describe strategy as an integrated cascade of choices. They offer a practical process for generating and testing strategic options, built around the question of what would have to be true for each option to succeed."
+    key_ideas:
+      - name: "The strategy choice cascade"
+        text: "Winning aspiration, where to play, how to win, the capabilities you need, and the management systems that support them."
+      - name: "Where to play and how to win"
+        text: "These two choices are the heart of strategy and must fit together."
+      - name: "Strategy is choice"
+        text: "Choosing what not to do is as important as choosing what to do."
+    tools:
+      - name: "What would have to be true?"
+        text: "For each option, list the conditions that would need to hold for it to work, then test the ones you're least sure of."
+      - name: "Cascade on a page"
+        text: "Write the five choices for your area and check they reinforce each other."
+    takeaways:
+      - "Choosing a pilot pathway and site is a 'where to play' choice. Make it explicit and explain why."
+      - "'What would have to be true' turns into an assumption log that feeds product gates."
+
+  - id: digital-transformation-at-scale
+    title: "Digital Transformation at Scale"
+    author: "Andrew Greenway, Ben Terrett, Mike Bracken and Tom Loosemore"
+    year: 2018
+    category: organisation
+    added: 2026-12-11
+    lede: "The founders of the Government Digital Service on how to change a large institution through delivery."
+    summary: "Four of the people who set up GDS describe how they did it and what other large organisations can learn. They argue that change comes from delivering working services, not from strategy documents, and cover building in-house teams, using spend controls, creating shared platforms and the politics of keeping support for the work."
+    key_ideas:
+      - name: "The strategy is delivery"
+        text: "Show working things early. Delivery builds credibility and support in a way plans can't."
+      - name: "Start small and visible"
+        text: "Pick a first project that is achievable and shows what a better way looks like."
+      - name: "Build in-house capability"
+        text: "Multidisciplinary teams with digital skills inside the organisation, not only in suppliers."
+      - name: "Platforms and standards"
+        text: "Shared components and service standards help good practice spread beyond one team."
+    tools:
+      - name: "Show the thing"
+        text: "Regular show-and-tells open to senior and policy colleagues, using working software instead of slides."
+      - name: "Spend controls"
+        text: "Use control of technology spend to steer the organisation towards good practice."
+    takeaways:
+      - "Invite policy colleagues to fortnightly show-and-tells to build trust in a test-and-learn approach."
+      - "Political cover comes from visible delivery; protect early wins."
+
+ideas:
+  - id: conways-law
+    title: "Conway's law"
+    author: "Melvin Conway"
+    year: 1968
+    category: organisation
+    added: 2026-12-11
+    lede: "Systems end up mirroring the communication structures of the organisations that design them."
+    summary: "Conway observed in his 1968 paper 'How Do Committees Invent?' that the design of a system reflects how the organisation that built it communicates. Separate teams that rarely talk produce separate components with awkward interfaces between them."
+    tools:
+      - name: "Inverse Conway manoeuvre"
+        text: "Organise teams to match the architecture you want, rather than the other way round."
+    takeaways:
+      - "If you want a shared platform, organise teams so they share it."
+
+  - id: strangler-fig
+    title: "Strangler fig pattern"
+    author: "Martin Fowler"
+    year: 2004
+    category: platforms
+    added: 2026-12-11
+    lede: "Replace a legacy system gradually, until the old one can be switched off."
+    summary: "Named after a fig that grows around a host tree, the pattern replaces a legacy system piece by piece. New capabilities sit behind a stable interface, and functions move across one at a time until the old system is no longer needed. It avoids the risks of a big-bang rewrite."
+    tools:
+      - name: "Routing layer"
+        text: "Put an interface in front of the legacy system so traffic can be moved to new components one capability at a time."
+    takeaways:
+      - "Keep the seam between new and old one-way, so the new system doesn't inherit legacy rules."
+
+  - id: reference-class-forecasting
+    title: "Reference-class forecasting"
+    author: "Kahneman and Tversky; developed by Bent Flyvbjerg"
+    year: 1979
+    category: execution
+    added: 2026-12-11
+    lede: "Forecast from what actually happened to similar projects, not from the plan in front of you."
+    summary: "Kahneman and Tversky described the planning fallacy: people underestimate time and cost by focusing on the specifics of their own plan. Taking the 'outside view' means starting from the results of a reference class of similar projects. Flyvbjerg turned this into a practical forecasting method for major projects."
+    tools:
+      - name: "Outside view"
+        text: "Find a group of comparable projects, look at their actual overruns, and use that distribution to set budgets and contingency."
+    takeaways:
+      - "Useful when challenging confident national rollout dates."
