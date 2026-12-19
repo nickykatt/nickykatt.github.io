@@ -1,0 +1,32 @@
+---
+layout: page
+title: Thought Stack
+permalink: /thoughtstack/
+noindex: true
+description: A mind map of ideas captured as voice notes, regrouped by theme each week.
+---
+
+<style>
+  .ts-intro { margin-bottom:12px; }
+  .ts-meta { font-size:14px; opacity:.7; margin:0 0 12px; }
+  .ts-map { border:1px solid rgba(128,128,128,.3); border-radius:12px; overflow:hidden; }
+  .ts-map .markmap { width:100%; height:70vh; min-height:420px; }
+  .ts-map svg { width:100%; height:100%; }
+  .ts-foot { font-size:14px; opacity:.7; margin-top:12px; }
+</style>
+
+<p class="ts-intro">Ideas I capture as voice notes, about work, film, books, play and anything else, regrouped by theme each week. Tap a branch to open or close it, and pinch or scroll to zoom.</p>
+<p class="ts-meta">Last updated: {{ site.data.thoughtstack.updated | default: "not yet" }}</p>
+
+<div class="ts-map">
+  <div class="markmap">
+    <script type="text/template">
+{% include thoughtstack-map.md %}
+    </script>
+  </div>
+</div>
+
+<p class="ts-foot">Work in progress, thinking out loud. Nothing here is a plan or an official view.</p>
+
+<script>window.markmap = { autoLoader: { toolbar: true } };</script>
+<script src="https://cdn.jsdelivr.net/npm/markmap-autoloader@0.18"></script>
